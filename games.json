@@ -4,10 +4,10 @@
       "id": "porojump",
       "title": "PORO JUMP",
       "description": "Прыжки по платформам за Поро: враги, монеты и магазин скинов.",
-      "version": "1.0.2",
+      "version": "1.0.3",
       "exe": "POROjump.exe",
-      "sha256": "a8c9a383a667e253486d322f9ecf2cd9165e882512321bb404d13bf9ec8ab16d",
-      "size": 38043052
+      "sha256": "61ed6711a7fdfd3fb116c7b65fa4bfb8aa9ed14d4d1a33870c8f3a5c7ae17e45",
+      "size": 52588877
     }
   ]
 }
