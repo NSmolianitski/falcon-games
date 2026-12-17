@@ -8,6 +8,16 @@
       "exe": "POROjump.exe",
       "sha256": "61ed6711a7fdfd3fb116c7b65fa4bfb8aa9ed14d4d1a33870c8f3a5c7ae17e45",
       "size": 52588877
+    },
+    {
+      "id": "leaguesurvivors",
+      "title": "LEAGUE SURVIVORS",
+      "description": "3D-выживание на MonoGame: герои, предметы и волны врагов.",
+      "version": "0.1.0",
+      "exe": "LeagueSurvivors.exe",
+      "sha256": "9fc3530b1b3beea59b92427bdf0063552d567f69db5ae10ce0d681187244001b",
+      "size": 136168805,
+      "test": true
     }
   ]
 }
