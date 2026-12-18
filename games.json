@@ -13,10 +13,10 @@
       "id": "leaguesurvivors",
       "title": "LEAGUE SURVIVORS",
       "description": "3D-выживание на MonoGame: герои, предметы и волны врагов.",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "exe": "LeagueSurvivors.exe",
-      "sha256": "9fc3530b1b3beea59b92427bdf0063552d567f69db5ae10ce0d681187244001b",
-      "size": 136168805,
+      "sha256": "eca523bb73c7ddcc295bebd3b408b3d139eedc4b7a8fcc0f8d871060db78e965",
+      "size": 136253106,
       "test": true
     }
   ]
