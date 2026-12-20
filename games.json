@@ -1,23 +1,32 @@
 {
-  "games": [
-    {
-      "id": "porojump",
-      "title": "PORO JUMP",
-      "description": "Прыжки по платформам за Поро: враги, монеты и магазин скинов.",
-      "version": "1.0.3",
-      "exe": "POROjump.exe",
-      "sha256": "61ed6711a7fdfd3fb116c7b65fa4bfb8aa9ed14d4d1a33870c8f3a5c7ae17e45",
-      "size": 52588877
-    },
-    {
-      "id": "leaguesurvivors",
-      "title": "LEAGUE SURVIVORS",
-      "description": "3D-выживание на MonoGame: герои, предметы и волны врагов.",
-      "version": "0.2.0",
-      "exe": "LeagueSurvivors.exe",
-      "sha256": "eca523bb73c7ddcc295bebd3b408b3d139eedc4b7a8fcc0f8d871060db78e965",
-      "size": 136253106,
-      "test": true
-    }
-  ]
+    "games":  [
+                  {
+                      "id":  "porojump",
+                      "title":  "PORO JUMP",
+                      "description":  "Прыжки по платформам за Поро: враги, монеты и магазин скинов.",
+                      "version":  "1.0.3",
+                      "exe":  "POROjump.exe",
+                      "sha256":  "61ed6711a7fdfd3fb116c7b65fa4bfb8aa9ed14d4d1a33870c8f3a5c7ae17e45",
+                      "size":  52588877
+                  },
+                  {
+                      "id":  "leaguesurvivors",
+                      "title":  "LEAGUE SURVIVORS",
+                      "description":  "3D-выживание на MonoGame: герои, предметы и волны врагов.",
+                      "version":  "0.2.0",
+                      "exe":  "LeagueSurvivors.exe",
+                      "sha256":  "eca523bb73c7ddcc295bebd3b408b3d139eedc4b7a8fcc0f8d871060db78e965",
+                      "size":  136253106,
+                      "test":  true
+                  },
+                  {
+                      "id":  "magicfootball",
+                      "title":  "MAGIC FOOTBALL",
+                      "description":  "LAN-футбол на Unity: 8 героев со способностями, боты и матчи до 5 на 5.",
+                      "version":  "0.8.0",
+                      "exe":  "MagicFootball.exe",
+                      "sha256":  "a77414671f1cb2e222538aeb31135f75ba130e86c2f661f535b025cf96539bde",
+                      "size":  82242418
+                  }
+              ]
 }
