@@ -23,10 +23,10 @@
                       "id":  "magicfootball",
                       "title":  "MAGIC FOOTBALL",
                       "description":  "LAN-футбол на Unity: 8 героев со способностями, боты и матчи до 5 на 5.",
-                      "version":  "0.10.0",
+                      "version":  "0.11.0",
                       "exe":  "MagicFootball.exe",
-                      "sha256":  "02407ac46c61e8b5213be27ade7ecc88171b3b8a71c4d697b67dd770d209cf06",
-                      "size":   117748522
+                      "sha256":  "ee39f18df8118342e70299da3f29bdebb10295e67bc77e1f9055bf6334e6e95a",
+                      "size":   117754005
                   }
               ]
 }
